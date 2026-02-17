@@ -9,6 +9,7 @@ import CompliancePage from './pages/CompliancePage';
 import ReportsPage from './pages/ReportsPage';
 import RiskDashboard from './pages/RiskDashboard';
 import InterventionQueuePage from './pages/InterventionQueuePage';
+import FeatureStorePage from './pages/FeatureStorePage';
 
 function App() {
   return (
@@ -27,6 +28,7 @@ function App() {
         <Route path="/compliance" element={<DashboardLayout children={<CompliancePage />} />} />
         <Route path="/reports" element={<DashboardLayout children={<ReportsPage />} />} />
         <Route path="/risk-intelligence" element={<DashboardLayout children={<RiskDashboard />} />} />
+        <Route path="/feature-store" element={<DashboardLayout children={<FeatureStorePage />} />} />
       </Routes>
     </Router>
   );

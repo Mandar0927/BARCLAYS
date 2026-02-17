@@ -28,7 +28,7 @@ const Sidebar = () => {
                     <ShieldCheck className="text-white w-6 h-6" />
                 </div>
                 <div>
-                    <h1 className="text-sm font-bold text-white tracking-tight uppercase">RiskIntel™</h1>
+                    <h1 className="text-sm font-bold text-white tracking-tight uppercase">FinTrust™</h1>
                     <p className="text-[10px] text-slate-500 font-mono font-bold leading-none mt-0.5">BANK-READY PLATFORM</p>
                 </div>
             </div>
