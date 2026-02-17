@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Enterprise Deep Navy Palette */
+  --bg-dark: #020617; /* Slate 950 */
+  --bg-deep-navy: #0f172a; /* Slate 900 */
+  --bg-card: rgba(30, 41, 59, 0.5); /* Slate 800 with opacity for glassmorphism */
+  
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  
+  --accent-blue: #3b82f6;
+  --accent-teal: #14b8a6;
+  
+  /* Risk Indicators */
+  --risk-low: #10b981; /* Emerald 500 */
+  --risk-medium: #f59e0b; /* Amber 500 */
+  --risk-high: #f43f5e; /* Rose 500 */
+
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-950 text-slate-50;
+    background: radial-gradient(circle at top center, #1e293b 0%, #020617 100%);
+    margin: 0;
+    min-height: 100vh;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply backdrop-blur-xl border border-white/10 rounded-2xl shadow-2xl;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.01) 100%);
+  }
+
+  .accent-glow {
+    box-shadow: 0 0 20px rgba(59, 130, 246, 0.3);
+  }
+
+  .btn-premium {
+    @apply px-4 py-2 bg-blue-600 hover:bg-blue-500 text-white rounded-lg transition-all duration-200 active:scale-95 font-medium shadow-lg hover:shadow-blue-500/25;
+  }
+
+  .risk-badge {
+    @apply px-2.5 py-0.5 rounded-full text-xs font-semibold border;
+  }
+
+  .risk-badge-low {
+    @apply risk-badge text-emerald-400 border-emerald-400/20 bg-emerald-400/10;
+  }
+
+  .risk-badge-medium {
+    @apply risk-badge text-amber-400 border-amber-400/20 bg-amber-400/10;
+  }
+
+  .risk-badge-high {
+    @apply risk-badge text-rose-400 border-rose-400/20 bg-rose-400/10;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-800 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-slate-700;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.4s ease-out forwards;
+}
+
+@keyframes glowPulse {
+  0% { box-shadow: 0 0 5px rgba(59, 130, 246, 0.2); }
+  50% { box-shadow: 0 0 20px rgba(59, 130, 246, 0.4); }
+  100% { box-shadow: 0 0 5px rgba(59, 130, 246, 0.2); }
+}
+
+.animate-glow {
+  animation: glowPulse 2s infinite ease-in-out;
+}

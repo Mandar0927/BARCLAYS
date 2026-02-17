@@ -1,0 +1,22 @@
+[
+  "risky_spend_ratio",
+  "obligation_pressure",
+  "survival_days",
+  "balance_acceleration",
+  "cashflow_slope_60d",
+  "net_cashflow",
+  "balance_velocity",
+  "category_entropy_30d",
+  "expense_volatility",
+  "balance",
+  "credit_utilization",
+  "utilization_slope_30d",
+  "credit_salary_interaction",
+  "days_above_85_30d",
+  "anomaly_score",
+  "early_warning_score",
+  "financial_stress_index",
+  "payment_instability_score",
+  "risk_momentum",
+  "liquidity_cushion"
+]

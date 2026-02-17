@@ -1,0 +1,17 @@
+{
+  "validation_results": {
+    "model_loading": "PASS",
+    "feature_consistency": "PASS",
+    "sample_prediction": "PASS",
+    "stress_simulation": "FAIL",
+    "shap_explainability": "PASS",
+    "sar_logic": "PASS",
+    "range_validation": "PASS",
+    "performance": "PASS",
+    "overall_system_status": "NEEDS ATTENTION"
+  },
+  "errors": [
+    "Missing stress scenarios: ['income_drop_20', 'interest_rate_rise_15', 'emi_increase_10']"
+  ],
+  "timestamp": "2026-02-15 14:22:50"
+}

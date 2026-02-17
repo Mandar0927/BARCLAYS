@@ -1,0 +1,36 @@
+{
+  "training_date": "2026-02-16T20:55:01.477260",
+  "model_type": "XGBoost",
+  "roc_auc": 0.9941959422657952,
+  "pr_auc": 0.9047399030672494,
+  "ks_stat": 0.9349323062558357,
+  "precision": 0.9024390243902439,
+  "recall": 0.7708333333333334,
+  "n_features": 20,
+  "n_train_samples": 8000,
+  "n_test_samples": 3000,
+  "default_rate_train": 0.019375,
+  "default_rate_test": 0.048,
+  "feature_importance_top5": [
+    {
+      "feature": "anomaly_score",
+      "importance": 0.5431315302848816
+    },
+    {
+      "feature": "payment_instability_score",
+      "importance": 0.175461545586586
+    },
+    {
+      "feature": "early_warning_score",
+      "importance": 0.08166023343801498
+    },
+    {
+      "feature": "risky_spend_ratio",
+      "importance": 0.0533192940056324
+    },
+    {
+      "feature": "category_entropy_30d",
+      "importance": 0.031161561608314514
+    }
+  ]
+}
